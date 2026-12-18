@@ -1,0 +1,30 @@
+/* Ember Duel page frame: a dark lava-lit stage that centres the duel canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #120806; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 520px at 50% 108%, rgba(255, 92, 20, 0.34), rgba(0, 0, 0, 0) 62%),
+    radial-gradient(900px 500px at 50% -12%, rgba(120, 30, 8, 0.5), rgba(0, 0, 0, 0) 60%),
+    #120806;
+}
+#stage { text-align: center; padding: 10px; }
+#duel-canvas {
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 3px #3a1c0d, 0 0 44px rgba(255, 110, 30, 0.22);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#controls-hint { color: #c99b6d; font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 2px; }
+/* Showcase mode fills the frame exactly, for the maker's screenshots. */
+body.showcase { background: #120806; }
+body.showcase #stage { padding: 0; }
+body.showcase #duel-canvas { width: 1280px; border-radius: 0; box-shadow: none; }
+body.showcase #controls-hint { display: none; }
